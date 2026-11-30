@@ -105,5 +105,4 @@
 
 ## GitHub activity
 
-<!-- Activity graph by https://github.com/Ashutosh00710/github-readme-activity-graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=teudwara-beep&amp;days=31&amp;bg_color=151021&amp;color=F0E6FF&amp;line=AC7DF4&amp;point=EADCFF&amp;area=true&amp;area_color=5C378F&amp;hide_border=true&amp;hide_title=true" width="100%" alt="Theekz’s GitHub contributions over the last 31 days">
+[View my contribution calendar](https://github.com/teudwara-beep#js-contribution-activity-description)
