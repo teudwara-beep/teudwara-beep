@@ -86,6 +86,10 @@
 
 </details>
 
+<p align="center">
+  <img src="assets/almost-touch.webp" width="660" alt="Two hands reaching toward each other, drawn in pale stippling on charcoal">
+</p>
+
 ## Small experiments
 
 <p align="center">
