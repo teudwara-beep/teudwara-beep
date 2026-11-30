@@ -9,8 +9,7 @@
 <h1 align="center">Hi, I'm Theekz</h1>
 
 <p align="center">
-  I like reading compiler output and stepping through code to see what it actually does.<br>
-  <img src="assets/violet-glint.gif" width="128" height="16" alt="">
+  I like reading compiler output and stepping through code to see what it actually does.
 </p>
 
 ## Tech stack
@@ -106,3 +105,7 @@
 ## GitHub activity
 
 [View my contribution calendar](https://github.com/teudwara-beep#js-contribution-activity-description)
+
+<p align="center">
+  <img src="assets/quiet-flight.webp" width="660" alt="A swallow in flight drawn with pale ASCII-style characters on charcoal">
+</p>
