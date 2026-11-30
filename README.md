@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/theekz-banner.png">
-    <source type="image/webp" srcset="assets/theekz-orbit.webp">
-    <img src="assets/theekz-banner.png" width="100%" alt="Theekz — a lavender wordmark beside a purple ringed planet">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner/theekz-graphite.png">
+    <source type="image/webp" srcset="assets/banner/theekz-graphite.webp">
+    <img src="assets/banner/theekz-graphite.png" width="100%" alt="Theekz in silver beside a ringed planet against charcoal">
   </picture>
 </p>
 
