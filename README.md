@@ -94,15 +94,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/compiler-preview.png">
-    <img src="assets/compiler-preview.gif" width="660" alt="Compiler output demo. A C++ function returning 6 × 7 becomes mov eax, 42 followed by ret in x86-64 assembly.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/experiments/compiler-output.png">
+    <img src="assets/experiments/compiler-output.gif" width="660" alt="Compiler output demo. A C++ function returning 6 × 7 becomes mov eax, 42 followed by ret in x86-64 assembly.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/memory-view.png">
-    <img src="assets/memory-view.gif" width="660" alt="Little-endian memory view. The 32-bit value 0x12345678 is stored as bytes 78 56 34 12, from lower to higher addresses.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/experiments/memory-view.png">
+    <img src="assets/experiments/memory-view.gif" width="660" alt="Little-endian memory view. The 32-bit value 0x12345678 is stored as bytes 78 56 34 12, from lower to higher addresses.">
   </picture>
 </p>
 
